@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  hospital-system:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    stdin_open: true
+    tty: true
